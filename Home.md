@@ -1,0 +1,2 @@
+Welcome to the IPythonTOC wiki!
+My motivation was the ability to create a Table of Contents as part of a template for all my notebooks. Others have approached the same problem by scraping html headers in the notebook. My approach was to create a python class for TOC that would spit out markup into a cell and remember the markup link that I manually copy and past into the TOC markup cell. The auto-generated markup include a link to the TOC so that you can alway jump back when needed
